@@ -1,4 +1,10 @@
 <div align="middle">
+
+<img width="200" height="95" alt="Chis-A (Clover by Flavor Foley)" src="https://files.catbox.moe/min8e8.jpg" />
+
+<br/>
+<br/>
+
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Lora&weight=400&size=22&duration=3900&pause=2&color=698844&center=true&vCenter=true&width=700&height=45&lines=if+i+falter,+and+i+turn+my+sight+around+.+.+.;would+it+sparkle+too?+♪" alt="Typing SVG With Clover (FLAVOR FOLEY)" /></a>
 
 <img width="400" height="2" alt="Screenshot 2026-05-10 191416" src="https://github.com/user-attachments/assets/65456d40-6e93-41a6-a531-8211f1240494" />
