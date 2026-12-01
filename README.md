@@ -1,6 +1,6 @@
 <div align="middle">
 
-<img width="200" height="95" alt="Chis-A (Clover by Flavor Foley)" src="https://files.catbox.moe/min8e8.jpg" />
+<img width="230" height="95" alt="Chis-A (Clover by Flavor Foley)" src="https://files.catbox.moe/min8e8.jpg" />
 
 <br/>
 <br/>
